@@ -1,6 +1,6 @@
 DELIMITER $$
 
-CREATE PROCEDURE ShowAllSubscribers()
+CREATE PROCEDURE ListAllSubscribers()
 BEGIN
     DECLARE finished INT DEFAULT FALSE;
     DECLARE name_holder VARCHAR(100);
