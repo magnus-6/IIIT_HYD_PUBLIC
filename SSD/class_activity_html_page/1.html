@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Surjit Mandal — Profile</title>
+  <style>
+    :root{--accent:#0b6efd;--muted:#6b7280;--bg:#f7fafc;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#111827}
+    .container{max-width:980px;margin:28px auto;padding:24px}
+    .card{background:var(--card);border-radius:14px;box-shadow:0 6px 20px rgba(17,24,39,0.06);padding:22px}
+
+    .header{display:flex;gap:18px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:14px;overflow:hidden;flex:0 0 120px;background:linear-gradient(135deg,#e6eefc,#fff)}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .title h1{margin:0;font-size:22px}
+    .title p{margin:6px 0 0;color:var(--muted)}
+
+    .links{margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}
+    .chip{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border-radius:999px;border:1px solid #e6eefc;background:#fff}
+    a{color:var(--accent);text-decoration:none}
+
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:18px}
+
+    .section{margin-bottom:14px}
+    h2{font-size:16px;margin:0 0 10px}
+    table{width:100%;border-collapse:collapse}
+    td,th{padding:8px 6px;border-bottom:1px dashed #eef2ff;text-align:left;font-size:14px}
+    th{width:24%;color:var(--muted);font-weight:600}
+
+    .projects .proj{margin-bottom:12px}
+    .proj .meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+    .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .badge{background:#f1f5f9;padding:6px 8px;border-radius:6px;font-size:13px}
+
+    .right .card{padding:16px}
+    .skills ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+    .skills li{background:#fff;border:1px solid #eef2ff;padding:8px 10px;border-radius:8px;font-size:13px}
+
+    .footer{margin-top:18px;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr}
+      .avatar{width:96px;height:96px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card header">
+      <div class="avatar">
+        <!-- Replace 'profile.jpg' with your photo file -->
+        <img src="profile.jpg" alt="Surjit Mandal"/>
+      </div>
+      <div style="flex:1">
+        <div class="title">
+          <h1>Surjit Mandal</h1>
+          <p>M.Tech (CSE) candidate · AI/ML researcher · Competitive programmer</p>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="grid">
+      <div>
+        <div class="card section">
+          <h2>About Me</h2>
+          <p style="margin:8px 0 0;line-height:1.55">I am Surjit Mandal, currently pursuing M.Tech in Computer Science & Engineering at IIIT Hyderabad (2025–present). My work sits at the intersection of computer vision, biometrics and practical ML systems — I build end-to-end solutions from dataset curation and model training to deployment on hardware. I enjoy algorithmic problem solving and competitive programming, and I am driven by real-world applications of deep learning and efficient system design.</p>
+        </div>
+
+  <div class="card section">
+<h2>Technical Skills</h2>
+<div class="skills">
+<h3>Languages</h3>
+<ul>
+<li>Python</li>
+<li>Java</li>
+<li>C / C++</li>
+</ul>
+
+
+<h3>Developer Tools</h3>
+<ul>
+<li>Git</li>
+<li>GitHub</li>
+<li>VS Code</li>
+<li>Google Colab</li>
+</ul>
+
+
+<h3>ML Libraries</h3>
+<ul>
+<li>NumPy</li>
+<li>Pandas</li>
+<li>Scikit-learn</li>
+<li>Matplotlib</li>
+</ul>
+
+
+<h3>Frameworks</h3>
+<ul>
+<li>TensorFlow</li>
+<li>Keras</li>
+<li>Flask</li>
+</ul>
+
+
+<h3>Databases</h3>
+<ul>
+<li>MySQL</li>
+</ul>
+</div>
+</div>
+
+        
+      </div>
+
+      <aside class="right">
+        <div class="card section">
+          <h2>Education</h2>
+          <table>
+            <tr><th>Degree</th><td>M.Tech (CSE) — IIIT Hyderabad, India</td></tr>
+            <tr><th>Year</th><td>2025 — present</td></tr>
+            <tr><th>CGPA</th><td>8.65</td></tr>
+
+            <tr><th>Degree</th><td>B.Tech (CSE) — Aliah University, Kolkata</td></tr>
+            <tr><th>Year</th><td>2017 — 2024</td></tr>
+            <tr><th>Board / Univ.</th><td>Aliah University</td></tr>
+
+            <tr><th>Class XII</th><td>Army Public School, Barrackpore — CBSE — 77.8% (2024)</td></tr>
+            <tr><th>Class X</th><td>Army Public School, Barrackpore — CBSE — (2019)</td></tr>
+          </table>
+        </div>
+
+        <div class="card section skills">
+          <h2>Technical Skills</h2>
+          <ul>
+            <li>Python</li>
+            <li>Java</li>
+            <li>C / C++</li>
+            <li>NumPy, Pandas, Scikit-learn, Matplotlib</li>
+            <li>TensorFlow, Keras, Flask</li>
+            <li>Git, GitHub, VS Code, Google Colab</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+
+       
+
+      </aside>
+    </div>
+
+    <div class="footer">Tip: replace <code>profile.jpg</code> with your profile photo and update any GitHub/LinkedIn/LeetCode links in the HTML file.</div>
+  </div>
+</body>
+</html>
